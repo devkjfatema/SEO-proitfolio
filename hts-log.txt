@@ -1,0 +1,15 @@
+HTTrack3.49-2+htsswf+htsjava launched on Fri, 26 Dec 2025 21:22:43 at https://templatemo.com/live/templatemo_565_onix_digital +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://templatemo.com/live/templatemo_565_onix_digital -O1 "H:\project\SEO proitfolio" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+21:22:44	Error: 	"No data (connection closed)" (-4) after 2 retries at link https://templatemo.com/robots.txt (from primary/primary)
+21:22:49	Warning: 	Retry after error -4 (No data (connection closed)) at link https://templatemo.com/cmp.js (from https://templatemo.com/live/templatemo_565_onix_digital)
+21:22:50	Warning: 	Retry after error -4 (No data (connection closed)) at link https://templatemo.com/images/templatemo-header-9e.png (from https://templatemo.com/tm-style-20250724d.css)
+21:22:50	Warning: 	Retry after error -4 (No data (connection closed)) at link https://templatemo.com/images/flashmo_download_bg.jpg (from https://templatemo.com/tm-style-20250724d.css)
+
+HTTrack Website Copier/3.49-2 mirror complete in 8 seconds : 12 links scanned, 8 files written (154782 bytes overall) [135674 bytes received at 16959 bytes/sec], 33806 bytes transferred using HTTP compression in 4 files, ratio 33%, 1.5 requests per connection
+(1 errors, 3 warnings, 0 messages)
